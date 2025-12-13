@@ -2,9 +2,9 @@
 
 namespace AlwaysCurious\LaravelAnniversary\Tests;
 
+use AlwaysCurious\LaravelAnniversary\LaravelAnniversaryServiceProvider;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Orchestra\Testbench\TestCase as Orchestra;
-use AlwaysCurious\LaravelAnniversary\LaravelAnniversaryServiceProvider;
 
 class TestCase extends Orchestra
 {

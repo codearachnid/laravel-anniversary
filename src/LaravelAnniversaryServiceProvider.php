@@ -2,9 +2,9 @@
 
 namespace AlwaysCurious\LaravelAnniversary;
 
+use AlwaysCurious\LaravelAnniversary\Commands\LaravelAnniversaryCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use AlwaysCurious\LaravelAnniversary\Commands\LaravelAnniversaryCommand;
 
 class LaravelAnniversaryServiceProvider extends PackageServiceProvider
 {
