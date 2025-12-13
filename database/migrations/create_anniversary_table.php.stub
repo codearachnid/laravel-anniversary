@@ -8,11 +8,9 @@ return new class extends Migration
 {
     public function up()
     {
-        Schema::create('laravel_anniversary_table', function (Blueprint $table) {
+        Schema::create('anniversaries', function (Blueprint $table) {
             $table->id();
-
-            // add fields
-
+            $table->timestamp('started_at');
             $table->timestamps();
         });
     }

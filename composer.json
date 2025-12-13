@@ -3,15 +3,18 @@
     "description": "A lightweight and playful Laravel package for celebrating another trip around the bright, shiny object in the sky.",
     "keywords": [
         "Always Curious",
+        "codearachnid",
         "laravel",
-        "laravel-anniversary"
+        "anniversary",
+        "celebrate",
+        "startup"
     ],
-    "homepage": "https://github.com/alwayscurious/laravel-anniversary",
+    "homepage": "https://github.com/codearachnid/laravel-anniversary",
     "license": "MIT",
     "authors": [
         {
             "name": "Timothy Wood",
-            "email": "codearachnid@gmail.com",
+            "email": "tim@alwayscurious.co",
             "role": "Developer"
         }
     ],
